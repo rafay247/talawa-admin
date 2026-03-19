@@ -6,7 +6,7 @@
 
 > `const` **actionItemCategory1**: `object`
 
-Defined in: [src/shared-components/ActionItems/ActionItem.mocks.ts:15](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/ActionItems/ActionItem.mocks.ts#L15)
+Defined in: src/shared-components/ActionItems/ActionItem.mocks.ts:15
 
 ## Type Declaration
 

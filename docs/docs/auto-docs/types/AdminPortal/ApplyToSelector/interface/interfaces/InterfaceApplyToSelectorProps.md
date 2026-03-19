@@ -4,7 +4,7 @@
 
 # Interface: InterfaceApplyToSelectorProps
 
-Defined in: [src/types/AdminPortal/ApplyToSelector/interface.ts:11](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/ApplyToSelector/interface.ts#L11)
+Defined in: src/types/AdminPortal/ApplyToSelector/interface.ts:11
 
 Props for ApplyToSelector component.
 
@@ -14,7 +14,7 @@ Props for ApplyToSelector component.
 
 > **applyTo**: [`ApplyToType`](../type-aliases/ApplyToType.md)
 
-Defined in: [src/types/AdminPortal/ApplyToSelector/interface.ts:13](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/ApplyToSelector/interface.ts#L13)
+Defined in: src/types/AdminPortal/ApplyToSelector/interface.ts:13
 
 Current selection value ('series' or 'instance')
 
@@ -24,7 +24,7 @@ Current selection value ('series' or 'instance')
 
 > **onChange**: (`value`) => `void`
 
-Defined in: [src/types/AdminPortal/ApplyToSelector/interface.ts:15](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/ApplyToSelector/interface.ts#L15)
+Defined in: src/types/AdminPortal/ApplyToSelector/interface.ts:15
 
 Callback fired when user changes the selection
 

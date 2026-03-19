@@ -6,7 +6,7 @@
 
 > **getPluginComponent**(`pluginId`, `componentName`): `ComponentType`\<\{ \}\>
 
-Defined in: [src/plugin/registry.tsx:251](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/plugin/registry.tsx#L251)
+Defined in: src/plugin/registry.tsx:251
 
 Get a specific component from a plugin
 

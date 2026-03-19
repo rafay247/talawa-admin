@@ -6,7 +6,7 @@
 
 > `const` **ENV\_KEYS**: `object`
 
-Defined in: [src/setup/utils.ts:4](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/setup/utils.ts#L4)
+Defined in: src/setup/utils.ts:4
 
 Environment variable key names used by the setup script
 

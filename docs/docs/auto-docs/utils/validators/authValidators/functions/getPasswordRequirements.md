@@ -6,7 +6,7 @@
 
 > **getPasswordRequirements**(`password`): [`InterfacePasswordRequirements`](../../../../types/Auth/ValidationInterfaces/interfaces/InterfacePasswordRequirements.md)
 
-Defined in: [src/utils/validators/authValidators.ts:87](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/utils/validators/authValidators.ts#L87)
+Defined in: src/utils/validators/authValidators.ts:87
 
 Checks password requirements status.
 

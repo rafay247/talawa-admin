@@ -4,7 +4,7 @@
 
 # Interface: InterfaceGroupModalProps
 
-Defined in: [src/types/UserPortal/GroupModal/interface.ts:7](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/GroupModal/interface.ts#L7)
+Defined in: src/types/UserPortal/GroupModal/interface.ts:7
 
 Props for GroupModal component.
 
@@ -14,7 +14,7 @@ Props for GroupModal component.
 
 > **eventId**: `string`
 
-Defined in: [src/types/UserPortal/GroupModal/interface.ts:10](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/GroupModal/interface.ts#L10)
+Defined in: src/types/UserPortal/GroupModal/interface.ts:10
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/types/UserPortal/GroupModal/interface.ts:10](https://github.com
 
 > **group**: [`InterfaceVolunteerGroupInfo`](../../../../../utils/interfaces/interfaces/InterfaceVolunteerGroupInfo.md)
 
-Defined in: [src/types/UserPortal/GroupModal/interface.ts:11](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/GroupModal/interface.ts#L11)
+Defined in: src/types/UserPortal/GroupModal/interface.ts:11
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/types/UserPortal/GroupModal/interface.ts:11](https://github.com
 
 > **hide**: () => `void`
 
-Defined in: [src/types/UserPortal/GroupModal/interface.ts:9](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/GroupModal/interface.ts#L9)
+Defined in: src/types/UserPortal/GroupModal/interface.ts:9
 
 #### Returns
 
@@ -42,7 +42,7 @@ Defined in: [src/types/UserPortal/GroupModal/interface.ts:9](https://github.com/
 
 > **isOpen**: `boolean`
 
-Defined in: [src/types/UserPortal/GroupModal/interface.ts:8](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/GroupModal/interface.ts#L8)
+Defined in: src/types/UserPortal/GroupModal/interface.ts:8
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/types/UserPortal/GroupModal/interface.ts:8](https://github.com/
 
 > **refetchGroups**: () => `void`
 
-Defined in: [src/types/UserPortal/GroupModal/interface.ts:12](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/GroupModal/interface.ts#L12)
+Defined in: src/types/UserPortal/GroupModal/interface.ts:12
 
 #### Returns
 

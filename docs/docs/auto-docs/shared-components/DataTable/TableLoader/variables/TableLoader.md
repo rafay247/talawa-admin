@@ -6,7 +6,7 @@
 
 > `const` **TableLoader**: \<`T`\>(`props`) => `ReactElement`
 
-Defined in: [src/shared-components/DataTable/TableLoader.tsx:69](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/DataTable/TableLoader.tsx#L69)
+Defined in: src/shared-components/DataTable/TableLoader.tsx:69
 
 ## Type Parameters
 

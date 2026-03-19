@@ -6,7 +6,7 @@
 
 > **CreateChatMembershipMutation** = (`options?`) => `Promise`\<`FetchResult`\<`unknown`\>\>
 
-Defined in: [src/types/UserPortal/CreateDirectChat/interface.ts:26](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/CreateDirectChat/interface.ts#L26)
+Defined in: src/types/UserPortal/CreateDirectChat/interface.ts:26
 
 ## Parameters
 

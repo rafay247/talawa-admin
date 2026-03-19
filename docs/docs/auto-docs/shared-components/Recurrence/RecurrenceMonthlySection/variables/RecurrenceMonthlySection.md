@@ -6,7 +6,7 @@
 
 > `const` **RecurrenceMonthlySection**: `React.FC`\<[`InterfaceRecurrenceMonthlySectionProps`](../../../../types/shared-components/Recurrence/interface/interfaces/InterfaceRecurrenceMonthlySectionProps.md)\>
 
-Defined in: [src/shared-components/Recurrence/RecurrenceMonthlySection.tsx:19](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/Recurrence/RecurrenceMonthlySection.tsx#L19)
+Defined in: src/shared-components/Recurrence/RecurrenceMonthlySection.tsx:19
 
 Monthly recurrence options section.
 

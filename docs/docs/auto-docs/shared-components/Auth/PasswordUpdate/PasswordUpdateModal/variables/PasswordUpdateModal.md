@@ -6,7 +6,7 @@
 
 > `const` **PasswordUpdateModal**: `React.FC`\<[`InterfacePasswordUpdateModalProps`](../../../../../types/shared-components/PasswordUpdateModal/interface/interfaces/InterfacePasswordUpdateModalProps.md)\>
 
-Defined in: [src/shared-components/Auth/PasswordUpdate/PasswordUpdateModal.tsx:26](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/Auth/PasswordUpdate/PasswordUpdateModal.tsx#L26)
+Defined in: src/shared-components/Auth/PasswordUpdate/PasswordUpdateModal.tsx:26
 
 PasswordUpdateModal component.
 

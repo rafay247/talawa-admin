@@ -6,7 +6,7 @@
 
 > `const` **mockOrgDataWithEmptyFields**: `object`
 
-Defined in: [src/components/AdminPortal/OrgSettings/General/OrgUpdate/OrgUpdateMocks.ts:26](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/components/AdminPortal/OrgSettings/General/OrgUpdate/OrgUpdateMocks.ts#L26)
+Defined in: src/components/AdminPortal/OrgSettings/General/OrgUpdate/OrgUpdateMocks.ts:26
 
 Variant with empty address fields for mutation payload tests.
 

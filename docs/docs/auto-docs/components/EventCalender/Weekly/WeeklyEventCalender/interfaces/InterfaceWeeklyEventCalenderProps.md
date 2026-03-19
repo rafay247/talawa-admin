@@ -4,7 +4,7 @@
 
 # Interface: InterfaceWeeklyEventCalenderProps
 
-Defined in: [src/components/EventCalender/Weekly/WeeklyEventCalender.tsx:47](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/components/EventCalender/Weekly/WeeklyEventCalender.tsx#L47)
+Defined in: src/components/EventCalender/Weekly/WeeklyEventCalender.tsx:47
 
 ## Extends
 
@@ -16,7 +16,7 @@ Defined in: [src/components/EventCalender/Weekly/WeeklyEventCalender.tsx:47](htt
 
 > **currentDate**: `Date`
 
-Defined in: [src/components/EventCalender/Weekly/WeeklyEventCalender.tsx:48](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/components/EventCalender/Weekly/WeeklyEventCalender.tsx#L48)
+Defined in: src/components/EventCalender/Weekly/WeeklyEventCalender.tsx:48
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/components/EventCalender/Weekly/WeeklyEventCalender.tsx:48](htt
 
 > `optional` **currentMonth**: `number`
 
-Defined in: [src/types/Event/interface.ts:130](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Event/interface.ts#L130)
+Defined in: src/types/Event/interface.ts:130
 
 #### Inherited from
 
@@ -36,7 +36,7 @@ Defined in: [src/types/Event/interface.ts:130](https://github.com/PalisadoesFoun
 
 > `optional` **currentYear**: `number`
 
-Defined in: [src/types/Event/interface.ts:131](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Event/interface.ts#L131)
+Defined in: src/types/Event/interface.ts:131
 
 #### Inherited from
 
@@ -48,7 +48,7 @@ Defined in: [src/types/Event/interface.ts:131](https://github.com/PalisadoesFoun
 
 > **eventData**: [`IEvent`](../../../../../types/Event/interface/interfaces/IEvent.md)[]
 
-Defined in: [src/types/Event/interface.ts:123](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Event/interface.ts#L123)
+Defined in: src/types/Event/interface.ts:123
 
 #### Inherited from
 
@@ -60,7 +60,7 @@ Defined in: [src/types/Event/interface.ts:123](https://github.com/PalisadoesFoun
 
 > `optional` **onMonthChange**: (`month`, `year`) => `void`
 
-Defined in: [src/types/Event/interface.ts:129](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Event/interface.ts#L129)
+Defined in: src/types/Event/interface.ts:129
 
 #### Parameters
 
@@ -86,7 +86,7 @@ Defined in: [src/types/Event/interface.ts:129](https://github.com/PalisadoesFoun
 
 > `optional` **orgData**: [`IOrgList`](../../../../../types/Event/interface/interfaces/IOrgList.md) \| [`InterfaceOrgForEventFilter`](../../../../../types/Event/interface/interfaces/InterfaceOrgForEventFilter.md)
 
-Defined in: [src/types/Event/interface.ts:125](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Event/interface.ts#L125)
+Defined in: src/types/Event/interface.ts:125
 
 #### Inherited from
 
@@ -98,7 +98,7 @@ Defined in: [src/types/Event/interface.ts:125](https://github.com/PalisadoesFoun
 
 > `optional` **refetchEvents**: () => `void`
 
-Defined in: [src/types/Event/interface.ts:124](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Event/interface.ts#L124)
+Defined in: src/types/Event/interface.ts:124
 
 #### Returns
 
@@ -114,7 +114,7 @@ Defined in: [src/types/Event/interface.ts:124](https://github.com/PalisadoesFoun
 
 > `optional` **userId**: `string`
 
-Defined in: [src/types/Event/interface.ts:127](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Event/interface.ts#L127)
+Defined in: src/types/Event/interface.ts:127
 
 #### Inherited from
 
@@ -126,7 +126,7 @@ Defined in: [src/types/Event/interface.ts:127](https://github.com/PalisadoesFoun
 
 > `optional` **userRole**: `string`
 
-Defined in: [src/types/Event/interface.ts:126](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Event/interface.ts#L126)
+Defined in: src/types/Event/interface.ts:126
 
 #### Inherited from
 
@@ -138,7 +138,7 @@ Defined in: [src/types/Event/interface.ts:126](https://github.com/PalisadoesFoun
 
 > `optional` **viewType**: [`ViewType`](../../../../../screens/AdminPortal/OrganizationEvents/OrganizationEvents/enumerations/ViewType.md)
 
-Defined in: [src/types/Event/interface.ts:128](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Event/interface.ts#L128)
+Defined in: src/types/Event/interface.ts:128
 
 #### Inherited from
 

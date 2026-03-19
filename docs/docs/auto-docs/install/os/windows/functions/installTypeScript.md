@@ -6,7 +6,7 @@
 
 > **installTypeScript**(): `Promise`\<`void`\>
 
-Defined in: [src/install/os/windows.ts:4](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/install/os/windows.ts#L4)
+Defined in: src/install/os/windows.ts:4
 
 ## Returns
 

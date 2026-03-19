@@ -6,7 +6,7 @@
 
 > **LoadingMoreRows**\<`T`\>(`props`): `Element`
 
-Defined in: [src/shared-components/DataTable/LoadingMoreRows.tsx:29](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/DataTable/LoadingMoreRows.tsx#L29)
+Defined in: src/shared-components/DataTable/LoadingMoreRows.tsx:29
 
 LoadingMoreRows component that displays skeleton rows appended to a table.
 

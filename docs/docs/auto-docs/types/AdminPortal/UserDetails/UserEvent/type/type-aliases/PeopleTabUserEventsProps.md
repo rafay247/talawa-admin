@@ -6,7 +6,7 @@
 
 > **PeopleTabUserEventsProps** = `object`
 
-Defined in: [src/types/AdminPortal/UserDetails/UserEvent/type.ts:2](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/UserDetails/UserEvent/type.ts#L2)
+Defined in: src/types/AdminPortal/UserDetails/UserEvent/type.ts:2
 
 Props for the UserEvents component.
 
@@ -16,7 +16,7 @@ Props for the UserEvents component.
 
 > `optional` **orgId**: `string`
 
-Defined in: [src/types/AdminPortal/UserDetails/UserEvent/type.ts:2](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/UserDetails/UserEvent/type.ts#L2)
+Defined in: src/types/AdminPortal/UserDetails/UserEvent/type.ts:2
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/types/AdminPortal/UserDetails/UserEvent/type.ts:2](https://gith
 
 > `optional` **userId**: `string`
 
-Defined in: [src/types/AdminPortal/UserDetails/UserEvent/type.ts:2](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/UserDetails/UserEvent/type.ts#L2)
+Defined in: src/types/AdminPortal/UserDetails/UserEvent/type.ts:2

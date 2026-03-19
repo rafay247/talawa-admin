@@ -6,7 +6,7 @@
 
 > **buildRecurrenceOptions**(`startDate`, `t`): [`InterfaceRecurrenceOption`](../interfaces/InterfaceRecurrenceOption.md)[]
 
-Defined in: [src/shared-components/EventForm/utils/recurrenceOptions.ts:26](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/EventForm/utils/recurrenceOptions.ts#L26)
+Defined in: src/shared-components/EventForm/utils/recurrenceOptions.ts:26
 
 Builds an array of recurrence options based on the event start date.
 

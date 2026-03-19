@@ -4,7 +4,7 @@
 
 # Interface: InterfaceAgendaItemCategoryList
 
-Defined in: [src/types/AdminPortal/Agenda/interface.ts:19](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/Agenda/interface.ts#L19)
+Defined in: src/types/AdminPortal/Agenda/interface.ts:19
 
 Defines the structure for a list of agenda item categories by organization.
 
@@ -14,4 +14,4 @@ Defines the structure for a list of agenda item categories by organization.
 
 > **agendaCategoriesByEventId**: [`InterfaceAgendaItemCategoryInfo`](InterfaceAgendaItemCategoryInfo.md)[]
 
-Defined in: [src/types/AdminPortal/Agenda/interface.ts:20](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/Agenda/interface.ts#L20)
+Defined in: src/types/AdminPortal/Agenda/interface.ts:20

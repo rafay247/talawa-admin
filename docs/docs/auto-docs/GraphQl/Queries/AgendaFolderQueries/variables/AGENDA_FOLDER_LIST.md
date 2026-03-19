@@ -6,7 +6,7 @@
 
 > `const` **AGENDA\_FOLDER\_LIST**: `DocumentNode`
 
-Defined in: [src/GraphQl/Queries/AgendaFolderQueries.ts:10](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/GraphQl/Queries/AgendaFolderQueries.ts#L10)
+Defined in: src/GraphQl/Queries/AgendaFolderQueries.ts:10
 
 GraphQL query to retrieve agenda folders by event ID.
 

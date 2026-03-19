@@ -6,7 +6,7 @@
 
 > **EventVisibility** = `"PUBLIC"` \| `"ORGANIZATION"` \| `"INVITE_ONLY"`
 
-Defined in: [src/shared-components/EventForm/utils/visibilityUtils.ts:11](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/EventForm/utils/visibilityUtils.ts#L11)
+Defined in: src/shared-components/EventForm/utils/visibilityUtils.ts:11
 
 Represents the visibility level of an event.
 - PUBLIC: Visible to everyone

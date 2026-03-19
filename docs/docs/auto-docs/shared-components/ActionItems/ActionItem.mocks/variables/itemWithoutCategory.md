@@ -6,7 +6,7 @@
 
 > `const` **itemWithoutCategory**: `object`
 
-Defined in: [src/shared-components/ActionItems/ActionItem.mocks.ts:134](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/ActionItems/ActionItem.mocks.ts#L134)
+Defined in: src/shared-components/ActionItems/ActionItem.mocks.ts:134
 
 ## Type Declaration
 

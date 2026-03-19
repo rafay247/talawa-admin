@@ -6,7 +6,7 @@
 
 > **SearchBar**(`props`): `Element`
 
-Defined in: [src/shared-components/DataTable/SearchBar.tsx:12](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/DataTable/SearchBar.tsx#L12)
+Defined in: src/shared-components/DataTable/SearchBar.tsx:12
 
 A controlled search input with optional clear button.
 

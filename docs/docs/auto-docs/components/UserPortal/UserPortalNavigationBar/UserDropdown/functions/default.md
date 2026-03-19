@@ -6,7 +6,7 @@
 
 > **default**(`props`): `Element`
 
-Defined in: [src/components/UserPortal/UserPortalNavigationBar/UserDropdown.tsx:40](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/components/UserPortal/UserPortalNavigationBar/UserDropdown.tsx#L40)
+Defined in: src/components/UserPortal/UserPortalNavigationBar/UserDropdown.tsx:40
 
 UserProfileDropdown Component
 

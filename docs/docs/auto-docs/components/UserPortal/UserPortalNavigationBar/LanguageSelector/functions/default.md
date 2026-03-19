@@ -6,7 +6,7 @@
 
 > **default**(`props`): `Element`
 
-Defined in: [src/components/UserPortal/UserPortalNavigationBar/LanguageSelector.tsx:48](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/components/UserPortal/UserPortalNavigationBar/LanguageSelector.tsx#L48)
+Defined in: src/components/UserPortal/UserPortalNavigationBar/LanguageSelector.tsx:48
 
 LanguageSelector Component
 

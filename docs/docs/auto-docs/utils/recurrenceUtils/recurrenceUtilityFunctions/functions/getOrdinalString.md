@@ -6,7 +6,7 @@
 
 > **getOrdinalString**(`num`): `string`
 
-Defined in: [src/utils/recurrenceUtils/recurrenceUtilityFunctions.ts:367](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/utils/recurrenceUtils/recurrenceUtilityFunctions.ts#L367)
+Defined in: src/utils/recurrenceUtils/recurrenceUtilityFunctions.ts:367
 
 Converts a number to its ordinal string representation
 

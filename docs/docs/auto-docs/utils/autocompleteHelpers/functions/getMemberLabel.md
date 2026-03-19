@@ -6,7 +6,7 @@
 
 > **getMemberLabel**(`member`): `string`
 
-Defined in: [src/utils/autocompleteHelpers.ts:21](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/utils/autocompleteHelpers.ts#L21)
+Defined in: src/utils/autocompleteHelpers.ts:21
 
 Gets the display label for a member, preferring First Last name, falling back to name.
 

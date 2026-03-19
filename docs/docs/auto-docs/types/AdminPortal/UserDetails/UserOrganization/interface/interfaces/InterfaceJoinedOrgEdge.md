@@ -4,7 +4,7 @@
 
 # Interface: InterfaceJoinedOrgEdge
 
-Defined in: [src/types/AdminPortal/UserDetails/UserOrganization/interface.ts:1](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/UserDetails/UserOrganization/interface.ts#L1)
+Defined in: src/types/AdminPortal/UserDetails/UserOrganization/interface.ts:1
 
 ## Properties
 
@@ -12,7 +12,7 @@ Defined in: [src/types/AdminPortal/UserDetails/UserOrganization/interface.ts:1](
 
 > **node**: `object`
 
-Defined in: [src/types/AdminPortal/UserDetails/UserOrganization/interface.ts:2](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/UserDetails/UserOrganization/interface.ts#L2)
+Defined in: src/types/AdminPortal/UserDetails/UserOrganization/interface.ts:2
 
 #### adminsCount
 

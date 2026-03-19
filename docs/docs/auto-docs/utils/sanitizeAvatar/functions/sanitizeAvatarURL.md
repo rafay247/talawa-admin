@@ -6,7 +6,7 @@
 
 > **sanitizeAvatarURL**(`url`): `string`
 
-Defined in: [src/utils/sanitizeAvatar.ts:47](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/utils/sanitizeAvatar.ts#L47)
+Defined in: src/utils/sanitizeAvatar.ts:47
 
 Normalizes an avatar URL by converting null-like values to an empty string.
 

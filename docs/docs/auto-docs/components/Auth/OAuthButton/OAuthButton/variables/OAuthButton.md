@@ -6,7 +6,7 @@
 
 > `const` **OAuthButton**: `React.FC`\<`Props`\>
 
-Defined in: [src/components/Auth/OAuthButton/OAuthButton.tsx:51](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/components/Auth/OAuthButton/OAuthButton.tsx#L51)
+Defined in: src/components/Auth/OAuthButton/OAuthButton.tsx:51
 
 A customizable OAuth authentication button component that supports multiple providers.
 

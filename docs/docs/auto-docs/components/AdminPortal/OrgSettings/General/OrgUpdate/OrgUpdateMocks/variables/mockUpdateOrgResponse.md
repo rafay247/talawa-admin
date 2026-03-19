@@ -6,7 +6,7 @@
 
 > `const` **mockUpdateOrgResponse**: `object`
 
-Defined in: [src/components/AdminPortal/OrgSettings/General/OrgUpdate/OrgUpdateMocks.ts:44](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/components/AdminPortal/OrgSettings/General/OrgUpdate/OrgUpdateMocks.ts#L44)
+Defined in: src/components/AdminPortal/OrgSettings/General/OrgUpdate/OrgUpdateMocks.ts:44
 
 Shared updateOrganization mutation response for test mocks; derives from mockOrgData.organization with mutation-specific fields.
 

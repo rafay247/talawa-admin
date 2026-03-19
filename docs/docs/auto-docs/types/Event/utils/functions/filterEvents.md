@@ -6,7 +6,7 @@
 
 > **filterEvents**(`eventData`, `orgData?`, `userRole?`, `userId?`): [`IEvent`](../../interface/interfaces/IEvent.md)[]
 
-Defined in: [src/types/Event/utils.ts:36](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Event/utils.ts#L36)
+Defined in: src/types/Event/utils.ts:36
 
 ## Parameters
 

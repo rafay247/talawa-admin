@@ -6,7 +6,7 @@
 
 > `const` **MOCKS\_EMPTY**: `object`[]
 
-Defined in: [src/screens/AdminPortal/EventVolunteers/Volunteers/Volunteers.mocks.ts:420](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/screens/AdminPortal/EventVolunteers/Volunteers/Volunteers.mocks.ts#L420)
+Defined in: src/screens/AdminPortal/EventVolunteers/Volunteers/Volunteers.mocks.ts:420
 
 ## Type Declaration
 

@@ -6,7 +6,7 @@
 
 > **Edge**\<`TNode`\> = \{ `node`: `TNode` \| `null`; \} \| `null`
 
-Defined in: [src/types/shared-components/DataTable/pagination.ts:28](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/DataTable/pagination.ts#L28)
+Defined in: src/types/shared-components/DataTable/pagination.ts:28
 
 A single edge in a GraphQL Relay connection.
 

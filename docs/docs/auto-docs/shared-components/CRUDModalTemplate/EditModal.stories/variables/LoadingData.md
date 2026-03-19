@@ -6,6 +6,6 @@
 
 > `const` **LoadingData**: `Story`
 
-Defined in: [src/shared-components/CRUDModalTemplate/EditModal.stories.tsx:121](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/CRUDModalTemplate/EditModal.stories.tsx#L121)
+Defined in: src/shared-components/CRUDModalTemplate/EditModal.stories.tsx:121
 
 EditModal showing loading state while fetching entity data

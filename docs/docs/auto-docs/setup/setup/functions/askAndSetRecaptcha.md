@@ -6,7 +6,7 @@
 
 > **askAndSetRecaptcha**(): `Promise`\<`void`\>
 
-Defined in: [src/setup/setup.ts:41](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/setup/setup.ts#L41)
+Defined in: src/setup/setup.ts:41
 
 Prompts user to configure reCAPTCHA settings and updates the .env file.
 

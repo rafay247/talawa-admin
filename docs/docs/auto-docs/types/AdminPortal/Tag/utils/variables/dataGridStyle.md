@@ -6,7 +6,7 @@
 
 > `const` **dataGridStyle**: `object`
 
-Defined in: [src/types/AdminPortal/Tag/utils.ts:3](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/Tag/utils.ts#L3)
+Defined in: src/types/AdminPortal/Tag/utils.ts:3
 
 ## Type Declaration
 

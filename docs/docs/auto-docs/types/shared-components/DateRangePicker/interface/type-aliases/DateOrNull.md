@@ -6,7 +6,7 @@
 
 > **DateOrNull** = `Date` \| `null`
 
-Defined in: [src/types/shared-components/DateRangePicker/interface.ts:20](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/DateRangePicker/interface.ts#L20)
+Defined in: src/types/shared-components/DateRangePicker/interface.ts:20
 
 DateRangePicker shared types
 

@@ -6,7 +6,7 @@
 
 > **formatPostForCard**(`post`, `refetch`): `Omit`\<[`InterfacePostCard`](../../../../utils/interfaces/interfaces/InterfacePostCard.md), `"image"` \| `"video"`\>
 
-Defined in: [src/shared-components/posts/helperFunctions.ts:24](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/posts/helperFunctions.ts#L24)
+Defined in: src/shared-components/posts/helperFunctions.ts:24
 
 Formats a post object to match the PostCard component's expected interface.
 

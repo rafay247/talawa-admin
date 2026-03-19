@@ -6,7 +6,7 @@
 
 > `const` **actionItemCategoryListQuery**: `object`
 
-Defined in: [src/shared-components/ActionItems/ActionItem.mocks.ts:265](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/ActionItems/ActionItem.mocks.ts#L265)
+Defined in: src/shared-components/ActionItems/ActionItem.mocks.ts:265
 
 ## Type Declaration
 

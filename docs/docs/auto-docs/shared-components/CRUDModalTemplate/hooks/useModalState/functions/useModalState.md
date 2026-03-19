@@ -6,7 +6,7 @@
 
 > **useModalState**(`initialState`): [`InterfaceUseModalStateReturn`](../../../../../types/shared-components/CRUDModalTemplate/interface/interfaces/InterfaceUseModalStateReturn.md)
 
-Defined in: [src/shared-components/CRUDModalTemplate/hooks/useModalState.ts:27](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/CRUDModalTemplate/hooks/useModalState.ts#L27)
+Defined in: src/shared-components/CRUDModalTemplate/hooks/useModalState.ts:27
 
 Custom hook for managing modal open/close state.
 

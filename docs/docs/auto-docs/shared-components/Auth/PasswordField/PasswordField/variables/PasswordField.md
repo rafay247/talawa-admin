@@ -6,7 +6,7 @@
 
 > `const` **PasswordField**: `React.FC`\<[`InterfacePasswordFieldProps`](../../../../../types/shared-components/Auth/PasswordField/interface/interfaces/InterfacePasswordFieldProps.md)\>
 
-Defined in: [src/shared-components/Auth/PasswordField/PasswordField.tsx:30](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/Auth/PasswordField/PasswordField.tsx#L30)
+Defined in: src/shared-components/Auth/PasswordField/PasswordField.tsx:30
 
 Reusable password input field with visibility toggle (show/hide password).
 

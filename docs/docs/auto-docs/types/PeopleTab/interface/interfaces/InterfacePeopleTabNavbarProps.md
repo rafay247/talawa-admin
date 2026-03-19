@@ -4,7 +4,7 @@
 
 # Interface: InterfacePeopleTabNavbarProps
 
-Defined in: [src/types/PeopleTab/interface.ts:34](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/PeopleTab/interface.ts#L34)
+Defined in: src/types/PeopleTab/interface.ts:34
 
 ## Properties
 
@@ -12,7 +12,7 @@ Defined in: [src/types/PeopleTab/interface.ts:34](https://github.com/PalisadoesF
 
 > `optional` **actions**: `ReactNode`
 
-Defined in: [src/types/PeopleTab/interface.ts:51](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/PeopleTab/interface.ts#L51)
+Defined in: src/types/PeopleTab/interface.ts:51
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/types/PeopleTab/interface.ts:51](https://github.com/PalisadoesF
 
 > `optional` **search**: `object`
 
-Defined in: [src/types/PeopleTab/interface.ts:36](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/PeopleTab/interface.ts#L36)
+Defined in: src/types/PeopleTab/interface.ts:36
 
 #### buttonTestId?
 
@@ -54,7 +54,7 @@ Defined in: [src/types/PeopleTab/interface.ts:36](https://github.com/PalisadoesF
 
 > `optional` **sorting**: `object`[]
 
-Defined in: [src/types/PeopleTab/interface.ts:42](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/PeopleTab/interface.ts#L42)
+Defined in: src/types/PeopleTab/interface.ts:42
 
 #### icon?
 
@@ -96,4 +96,4 @@ Defined in: [src/types/PeopleTab/interface.ts:42](https://github.com/PalisadoesF
 
 > `optional` **title**: `string`
 
-Defined in: [src/types/PeopleTab/interface.ts:35](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/PeopleTab/interface.ts#L35)
+Defined in: src/types/PeopleTab/interface.ts:35

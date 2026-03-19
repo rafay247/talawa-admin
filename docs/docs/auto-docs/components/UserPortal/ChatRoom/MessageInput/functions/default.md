@@ -6,7 +6,7 @@
 
 > **default**(`__namedParameters`): `Element`
 
-Defined in: [src/components/UserPortal/ChatRoom/MessageInput.tsx:60](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/components/UserPortal/ChatRoom/MessageInput.tsx#L60)
+Defined in: src/components/UserPortal/ChatRoom/MessageInput.tsx:60
 
 ## Parameters
 

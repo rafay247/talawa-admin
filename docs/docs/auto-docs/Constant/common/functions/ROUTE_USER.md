@@ -6,7 +6,7 @@
 
 > **ROUTE\_USER**(`compId`): `string`
 
-Defined in: [src/Constant/common.ts:62](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/Constant/common.ts#L62)
+Defined in: src/Constant/common.ts:62
 
 Generates the route for a user component.
 

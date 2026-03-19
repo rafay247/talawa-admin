@@ -6,7 +6,7 @@
 
 > **default**(): `Element`
 
-Defined in: [src/components/UserPortal/OrganizationSidebar/OrganizationSidebar.tsx:45](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/components/UserPortal/OrganizationSidebar/OrganizationSidebar.tsx#L45)
+Defined in: src/components/UserPortal/OrganizationSidebar/OrganizationSidebar.tsx:45
 
 ## Returns
 

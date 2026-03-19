@@ -6,7 +6,7 @@
 
 > `const` **itemWithUser1**: `object`
 
-Defined in: [src/shared-components/ActionItems/ActionItem.mocks.ts:55](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/ActionItems/ActionItem.mocks.ts#L55)
+Defined in: src/shared-components/ActionItems/ActionItem.mocks.ts:55
 
 ## Type Declaration
 

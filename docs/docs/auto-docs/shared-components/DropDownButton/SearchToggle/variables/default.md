@@ -6,7 +6,7 @@
 
 > `const` **default**: `ForwardRefExoticComponent`\<[`InterfaceSearchToggleProps`](../../../../types/shared-components/DropDownButton/interface/interfaces/InterfaceSearchToggleProps.md) & `RefAttributes`\<`HTMLDivElement`\>\>
 
-Defined in: [src/shared-components/DropDownButton/SearchToggle.tsx:12](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/DropDownButton/SearchToggle.tsx#L12)
+Defined in: src/shared-components/DropDownButton/SearchToggle.tsx:12
 
 Custom Toggle for Search functionality.
 Renders an input field that acts as a dropdown toggle.

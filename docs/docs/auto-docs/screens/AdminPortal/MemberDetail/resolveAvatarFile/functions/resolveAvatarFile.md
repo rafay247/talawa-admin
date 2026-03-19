@@ -6,7 +6,7 @@
 
 > **resolveAvatarFile**(`__namedParameters`): `Promise`\<`File`\>
 
-Defined in: [src/screens/AdminPortal/MemberDetail/resolveAvatarFile.ts:16](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/screens/AdminPortal/MemberDetail/resolveAvatarFile.ts#L16)
+Defined in: src/screens/AdminPortal/MemberDetail/resolveAvatarFile.ts:16
 
 ## Parameters
 

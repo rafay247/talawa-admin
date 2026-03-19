@@ -6,7 +6,7 @@
 
 > **validateName**(`name`): [`InterfaceValidationResult`](../../../../types/Auth/ValidationInterfaces/interfaces/InterfaceValidationResult.md)
 
-Defined in: [src/utils/validators/authValidators.ts:58](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/utils/validators/authValidators.ts#L58)
+Defined in: src/utils/validators/authValidators.ts:58
 
 Validates name field requirements.
 

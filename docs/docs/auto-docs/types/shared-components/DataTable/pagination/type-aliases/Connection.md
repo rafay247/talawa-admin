@@ -6,7 +6,7 @@
 
 > **Connection**\<`TNode`\> = \{ `edges?`: [`Edge`](Edge.md)\<`TNode`\>[] \| `null`; `pageInfo?`: [`PageInfo`](PageInfo.md) \| `null`; \} \| `null` \| `undefined`
 
-Defined in: [src/types/shared-components/DataTable/pagination.ts:48](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/DataTable/pagination.ts#L48)
+Defined in: src/types/shared-components/DataTable/pagination.ts:48
 
 GraphQL Relay connection pattern for paginated data.
 

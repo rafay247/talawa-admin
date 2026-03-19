@@ -6,7 +6,7 @@
 
 > **logInfo**(`message`): `void`
 
-Defined in: [src/install/utils/logger.ts:18](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/install/utils/logger.ts#L18)
+Defined in: src/install/utils/logger.ts:18
 
 ## Parameters
 

@@ -6,7 +6,7 @@
 
 > **DataTableTable**\<`T`\>(`props`): `Element`
 
-Defined in: [src/shared-components/DataTable/DataTableTable.tsx:60](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/DataTable/DataTableTable.tsx#L60)
+Defined in: src/shared-components/DataTable/DataTableTable.tsx:60
 
 DataTableTable component for rendering the core table structure.
 

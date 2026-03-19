@@ -6,7 +6,7 @@
 
 > `const` **completeActionForInstanceMutation**: `object`
 
-Defined in: [src/shared-components/ActionItems/ActionItem.mocks.ts:454](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/ActionItems/ActionItem.mocks.ts#L454)
+Defined in: src/shared-components/ActionItems/ActionItem.mocks.ts:454
 
 ## Type Declaration
 

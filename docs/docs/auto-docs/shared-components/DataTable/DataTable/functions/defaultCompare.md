@@ -6,7 +6,7 @@
 
 > **defaultCompare**(`a`, `b`): `number`
 
-Defined in: [src/shared-components/DataTable/DataTable.tsx:52](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/DataTable/DataTable.tsx#L52)
+Defined in: src/shared-components/DataTable/DataTable.tsx:52
 
 **`Internal`**
 

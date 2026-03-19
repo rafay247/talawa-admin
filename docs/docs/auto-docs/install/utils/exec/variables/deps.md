@@ -6,7 +6,7 @@
 
 > `const` **deps**: `object`
 
-Defined in: [src/install/utils/exec.ts:21](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/install/utils/exec.ts#L21)
+Defined in: src/install/utils/exec.ts:21
 
 ## Type Declaration
 

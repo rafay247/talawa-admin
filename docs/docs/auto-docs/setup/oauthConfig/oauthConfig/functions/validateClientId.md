@@ -6,7 +6,7 @@
 
 > **validateClientId**(`value`, `provider`): `string` \| `boolean`
 
-Defined in: [src/setup/oauthConfig/oauthConfig.ts:23](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/setup/oauthConfig/oauthConfig.ts#L23)
+Defined in: src/setup/oauthConfig/oauthConfig.ts:23
 
 Validates that a client ID is not empty or whitespace-only.
 

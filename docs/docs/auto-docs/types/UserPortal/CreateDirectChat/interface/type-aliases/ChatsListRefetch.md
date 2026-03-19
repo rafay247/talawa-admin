@@ -6,7 +6,7 @@
 
 > **ChatsListRefetch** = (`variables?`) => `Promise`\<`ApolloQueryResult`\<`unknown`\>\>
 
-Defined in: [src/types/UserPortal/CreateDirectChat/interface.ts:11](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/CreateDirectChat/interface.ts#L11)
+Defined in: src/types/UserPortal/CreateDirectChat/interface.ts:11
 
 ## Parameters
 

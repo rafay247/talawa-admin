@@ -6,7 +6,7 @@
 
 > `const` **SEARCH\_EMPTY\_MOCKS**: `object`[]
 
-Defined in: [src/screens/AdminPortal/Leaderboard/Leaderboard.mocks.ts:208](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/screens/AdminPortal/Leaderboard/Leaderboard.mocks.ts#L208)
+Defined in: src/screens/AdminPortal/Leaderboard/Leaderboard.mocks.ts:208
 
 ## Type Declaration
 

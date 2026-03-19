@@ -4,7 +4,7 @@
 
 # Interface: InterfaceProfileDropdownProps
 
-Defined in: [src/types/shared-components/ProfileDropdown/interface.ts:6](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/ProfileDropdown/interface.ts#L6)
+Defined in: src/types/shared-components/ProfileDropdown/interface.ts:6
 
 ProfileDropdown component interface definition
 This file defines the TypeScript interface for the ProfileDropdown component props.
@@ -16,7 +16,7 @@ It ensures type safety and provides clear documentation for the expected props.
 
 > `optional` **portal**: `"user"` \| `"admin"`
 
-Defined in: [src/types/shared-components/ProfileDropdown/interface.ts:13](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/ProfileDropdown/interface.ts#L13)
+Defined in: src/types/shared-components/ProfileDropdown/interface.ts:13
 
 Optional prop to specify the portal type for navigation purposes.
 Acceptable values are 'admin' or 'user'. This prop is used to determine

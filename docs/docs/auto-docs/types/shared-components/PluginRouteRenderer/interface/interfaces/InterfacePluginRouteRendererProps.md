@@ -4,7 +4,7 @@
 
 # Interface: InterfacePluginRouteRendererProps
 
-Defined in: [src/types/shared-components/PluginRouteRenderer/interface.ts:7](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/PluginRouteRenderer/interface.ts#L7)
+Defined in: src/types/shared-components/PluginRouteRenderer/interface.ts:7
 
 Props for PluginRouteRenderer component.
 
@@ -14,7 +14,7 @@ Props for PluginRouteRenderer component.
 
 > `optional` **fallback**: `ReactNode`
 
-Defined in: [src/types/shared-components/PluginRouteRenderer/interface.ts:9](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/PluginRouteRenderer/interface.ts#L9)
+Defined in: src/types/shared-components/PluginRouteRenderer/interface.ts:9
 
 ***
 
@@ -22,4 +22,4 @@ Defined in: [src/types/shared-components/PluginRouteRenderer/interface.ts:9](htt
 
 > **route**: [`IRouteExtension`](../../../../../plugin/types/interfaces/IRouteExtension.md)
 
-Defined in: [src/types/shared-components/PluginRouteRenderer/interface.ts:8](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/PluginRouteRenderer/interface.ts#L8)
+Defined in: src/types/shared-components/PluginRouteRenderer/interface.ts:8

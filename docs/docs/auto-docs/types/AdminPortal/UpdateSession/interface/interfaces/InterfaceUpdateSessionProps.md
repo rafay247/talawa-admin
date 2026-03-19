@@ -4,7 +4,7 @@
 
 # Interface: InterfaceUpdateSessionProps
 
-Defined in: [src/types/AdminPortal/UpdateSession/interface.ts:4](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/UpdateSession/interface.ts#L4)
+Defined in: src/types/AdminPortal/UpdateSession/interface.ts:4
 
 Props for UpdateSession component.
 
@@ -14,7 +14,7 @@ Props for UpdateSession component.
 
 > `optional` **onValueChange**: (`value`) => `void`
 
-Defined in: [src/types/AdminPortal/UpdateSession/interface.ts:8](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/UpdateSession/interface.ts#L8)
+Defined in: src/types/AdminPortal/UpdateSession/interface.ts:8
 
 Callback invoked when the timeout value changes.
 

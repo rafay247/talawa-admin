@@ -6,4 +6,4 @@
 
 > `const` **MISSING\_DATE\_MOCKS**: `MockedResponse`[]
 
-Defined in: [src/components/AdminPortal/EventManagement/EventRegistrant/Registrations.mocks.ts:254](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/components/AdminPortal/EventManagement/EventRegistrant/Registrations.mocks.ts#L254)
+Defined in: src/components/AdminPortal/EventManagement/EventRegistrant/Registrations.mocks.ts:254

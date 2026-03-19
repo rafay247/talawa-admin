@@ -6,7 +6,7 @@
 
 > **handleOAuthLink**(`client`, `provider`, `authorizationCode`, `redirectUri`): `Promise`\<[`InterfaceOAuthLinkResponse`](../../../../types/Auth/auth/interfaces/InterfaceOAuthLinkResponse.md)\>
 
-Defined in: [src/utils/oauth/oauthFlowHandler.ts:102](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/utils/oauth/oauthFlowHandler.ts#L102)
+Defined in: src/utils/oauth/oauthFlowHandler.ts:102
 
 Links an existing user account with an OAuth provider.
 

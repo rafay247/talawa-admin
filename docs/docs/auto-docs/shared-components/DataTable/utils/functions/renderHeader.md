@@ -6,7 +6,7 @@
 
 > **renderHeader**(`header`): `ReactNode`
 
-Defined in: [src/shared-components/DataTable/utils.ts:12](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/DataTable/utils.ts#L12)
+Defined in: src/shared-components/DataTable/utils.ts:12
 
 Renders the header of a column.
 

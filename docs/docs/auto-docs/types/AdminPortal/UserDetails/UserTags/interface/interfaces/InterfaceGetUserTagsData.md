@@ -4,7 +4,7 @@
 
 # Interface: InterfaceGetUserTagsData
 
-Defined in: [src/types/AdminPortal/UserDetails/UserTags/interface.ts:11](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/UserDetails/UserTags/interface.ts#L11)
+Defined in: src/types/AdminPortal/UserDetails/UserTags/interface.ts:11
 
 Shape of the GraphQL response for the GetUserTags query.
 
@@ -14,4 +14,4 @@ Shape of the GraphQL response for the GetUserTags query.
 
 > **userTags**: [`InterfaceUserTagGQL`](InterfaceUserTagGQL.md)[]
 
-Defined in: [src/types/AdminPortal/UserDetails/UserTags/interface.ts:12](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/UserDetails/UserTags/interface.ts#L12)
+Defined in: src/types/AdminPortal/UserDetails/UserTags/interface.ts:12

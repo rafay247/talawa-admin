@@ -4,7 +4,7 @@
 
 # Interface: ISidebarPluginSectionProps
 
-Defined in: [src/types/SidebarPluginSection/interface.ts:6](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/SidebarPluginSection/interface.ts#L6)
+Defined in: src/types/SidebarPluginSection/interface.ts:6
 
 Interface for SidebarPluginSection component props.
 
@@ -14,7 +14,7 @@ Interface for SidebarPluginSection component props.
 
 > **hideDrawer**: `boolean`
 
-Defined in: [src/types/SidebarPluginSection/interface.ts:10](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/SidebarPluginSection/interface.ts#L10)
+Defined in: src/types/SidebarPluginSection/interface.ts:10
 
 Whether the drawer is hidden/collapsed
 
@@ -24,7 +24,7 @@ Whether the drawer is hidden/collapsed
 
 > `optional` **onItemClick**: () => `void`
 
-Defined in: [src/types/SidebarPluginSection/interface.ts:14](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/SidebarPluginSection/interface.ts#L14)
+Defined in: src/types/SidebarPluginSection/interface.ts:14
 
 (Optional) Handler for plugin item clicks
 
@@ -38,7 +38,7 @@ Defined in: [src/types/SidebarPluginSection/interface.ts:14](https://github.com/
 
 > `optional` **orgId**: `string`
 
-Defined in: [src/types/SidebarPluginSection/interface.ts:12](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/SidebarPluginSection/interface.ts#L12)
+Defined in: src/types/SidebarPluginSection/interface.ts:12
 
 (Optional) Organization ID for org-specific plugins
 
@@ -48,7 +48,7 @@ Defined in: [src/types/SidebarPluginSection/interface.ts:12](https://github.com/
 
 > **pluginItems**: [`IDrawerExtension`](../../../../plugin/types/interfaces/IDrawerExtension.md)[]
 
-Defined in: [src/types/SidebarPluginSection/interface.ts:8](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/SidebarPluginSection/interface.ts#L8)
+Defined in: src/types/SidebarPluginSection/interface.ts:8
 
 Array of plugin drawer items
 
@@ -58,6 +58,6 @@ Array of plugin drawer items
 
 > `optional` **useSimpleButton**: `boolean`
 
-Defined in: [src/types/SidebarPluginSection/interface.ts:16](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/SidebarPluginSection/interface.ts#L16)
+Defined in: src/types/SidebarPluginSection/interface.ts:16
 
 (Optional) Use simple button style (for org drawers)

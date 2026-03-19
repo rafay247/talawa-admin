@@ -6,7 +6,7 @@
 
 > `const` **default**: `React.FC`\<[`InterfaceAgendaItemsDeleteModalProps`](../../../../../../types/AdminPortal/Agenda/interface/interfaces/InterfaceAgendaItemsDeleteModalProps.md)\>
 
-Defined in: [src/components/AdminPortal/AgendaItems/Delete/AgendaItemsDeleteModal.tsx:27](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/components/AdminPortal/AgendaItems/Delete/AgendaItemsDeleteModal.tsx#L27)
+Defined in: src/components/AdminPortal/AgendaItems/Delete/AgendaItemsDeleteModal.tsx:27
 
 AgendaItemsDeleteModal
 

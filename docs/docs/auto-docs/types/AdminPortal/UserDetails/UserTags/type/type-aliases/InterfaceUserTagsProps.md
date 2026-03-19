@@ -6,7 +6,7 @@
 
 > **InterfaceUserTagsProps** = `object`
 
-Defined in: [src/types/AdminPortal/UserDetails/UserTags/type.ts:2](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/UserDetails/UserTags/type.ts#L2)
+Defined in: src/types/AdminPortal/UserDetails/UserTags/type.ts:2
 
 Props for the UserTags component.
 
@@ -16,4 +16,4 @@ Props for the UserTags component.
 
 > `optional` **id**: `string`
 
-Defined in: [src/types/AdminPortal/UserDetails/UserTags/type.ts:2](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/UserDetails/UserTags/type.ts#L2)
+Defined in: src/types/AdminPortal/UserDetails/UserTags/type.ts:2

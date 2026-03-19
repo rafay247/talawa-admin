@@ -6,7 +6,7 @@
 
 > **sanitizeAvatars**(`file`, `fallbackUrl`): `string`
 
-Defined in: [src/utils/sanitizeAvatar.ts:8](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/utils/sanitizeAvatar.ts#L8)
+Defined in: src/utils/sanitizeAvatar.ts:8
 
 Sanitizes a file-based or URL-based avatar source.
 

@@ -6,7 +6,7 @@
 
 > `const` **itemWithEmptyAssigneeName**: `object`
 
-Defined in: [src/shared-components/ActionItems/ActionItem.mocks.ts:161](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/ActionItems/ActionItem.mocks.ts#L161)
+Defined in: src/shared-components/ActionItems/ActionItem.mocks.ts:161
 
 ## Type Declaration
 

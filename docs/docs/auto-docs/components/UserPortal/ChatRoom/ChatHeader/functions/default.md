@@ -6,7 +6,7 @@
 
 > **default**(`__namedParameters`): `Element`
 
-Defined in: [src/components/UserPortal/ChatRoom/ChatHeader.tsx:30](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/components/UserPortal/ChatRoom/ChatHeader.tsx#L30)
+Defined in: src/components/UserPortal/ChatRoom/ChatHeader.tsx:30
 
 ## Parameters
 

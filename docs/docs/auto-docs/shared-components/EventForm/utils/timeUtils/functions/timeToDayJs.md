@@ -6,7 +6,7 @@
 
 > **timeToDayJs**(`time`): `Dayjs`
 
-Defined in: [src/shared-components/EventForm/utils/timeUtils.ts:13](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/EventForm/utils/timeUtils.ts#L13)
+Defined in: src/shared-components/EventForm/utils/timeUtils.ts:13
 
 Converts a time string (HH:mm:ss) to a dayjs object.
 

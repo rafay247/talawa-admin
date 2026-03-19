@@ -6,7 +6,7 @@
 
 > **default**(`props`): `Element`
 
-Defined in: [src/shared-components/ActionItems/ActionItemModal/ModalStub.tsx:14](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/ActionItems/ActionItemModal/ModalStub.tsx#L14)
+Defined in: src/shared-components/ActionItems/ActionItemModal/ModalStub.tsx:14
 
 Renders a minimal form wrapper for modal test mocks.
 

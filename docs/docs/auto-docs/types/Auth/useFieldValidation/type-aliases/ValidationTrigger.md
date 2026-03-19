@@ -6,4 +6,4 @@
 
 > **ValidationTrigger** = `"onChange"` \| `"onBlur"` \| `"manual"`
 
-Defined in: [src/types/Auth/useFieldValidation.ts:6](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Auth/useFieldValidation.ts#L6)
+Defined in: src/types/Auth/useFieldValidation.ts:6

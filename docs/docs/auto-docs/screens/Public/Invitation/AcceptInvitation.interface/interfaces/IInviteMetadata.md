@@ -4,7 +4,7 @@
 
 # Interface: IInviteMetadata
 
-Defined in: [src/screens/Public/Invitation/AcceptInvitation.interface.ts:4](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/screens/Public/Invitation/AcceptInvitation.interface.ts#L4)
+Defined in: src/screens/Public/Invitation/AcceptInvitation.interface.ts:4
 
 Shape of the event invitation payload returned by verifyEventInvitation.
 
@@ -14,7 +14,7 @@ Shape of the event invitation payload returned by verifyEventInvitation.
 
 > `optional` **eventId**: `string`
 
-Defined in: [src/screens/Public/Invitation/AcceptInvitation.interface.ts:10](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/screens/Public/Invitation/AcceptInvitation.interface.ts#L10)
+Defined in: src/screens/Public/Invitation/AcceptInvitation.interface.ts:10
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/screens/Public/Invitation/AcceptInvitation.interface.ts:10](htt
 
 > `optional` **expiresAt**: `string`
 
-Defined in: [src/screens/Public/Invitation/AcceptInvitation.interface.ts:9](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/screens/Public/Invitation/AcceptInvitation.interface.ts#L9)
+Defined in: src/screens/Public/Invitation/AcceptInvitation.interface.ts:9
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/screens/Public/Invitation/AcceptInvitation.interface.ts:9](http
 
 > **invitationToken**: `string`
 
-Defined in: [src/screens/Public/Invitation/AcceptInvitation.interface.ts:5](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/screens/Public/Invitation/AcceptInvitation.interface.ts#L5)
+Defined in: src/screens/Public/Invitation/AcceptInvitation.interface.ts:5
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [src/screens/Public/Invitation/AcceptInvitation.interface.ts:5](http
 
 > `optional` **inviteeEmailMasked**: `string`
 
-Defined in: [src/screens/Public/Invitation/AcceptInvitation.interface.ts:6](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/screens/Public/Invitation/AcceptInvitation.interface.ts#L6)
+Defined in: src/screens/Public/Invitation/AcceptInvitation.interface.ts:6
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [src/screens/Public/Invitation/AcceptInvitation.interface.ts:6](http
 
 > `optional` **inviteeName**: `string`
 
-Defined in: [src/screens/Public/Invitation/AcceptInvitation.interface.ts:7](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/screens/Public/Invitation/AcceptInvitation.interface.ts#L7)
+Defined in: src/screens/Public/Invitation/AcceptInvitation.interface.ts:7
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/screens/Public/Invitation/AcceptInvitation.interface.ts:7](http
 
 > `optional` **organizationId**: `string`
 
-Defined in: [src/screens/Public/Invitation/AcceptInvitation.interface.ts:12](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/screens/Public/Invitation/AcceptInvitation.interface.ts#L12)
+Defined in: src/screens/Public/Invitation/AcceptInvitation.interface.ts:12
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [src/screens/Public/Invitation/AcceptInvitation.interface.ts:12](htt
 
 > `optional` **recurringEventInstanceId**: `string`
 
-Defined in: [src/screens/Public/Invitation/AcceptInvitation.interface.ts:11](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/screens/Public/Invitation/AcceptInvitation.interface.ts#L11)
+Defined in: src/screens/Public/Invitation/AcceptInvitation.interface.ts:11
 
 ***
 
@@ -70,4 +70,4 @@ Defined in: [src/screens/Public/Invitation/AcceptInvitation.interface.ts:11](htt
 
 > `optional` **status**: `string`
 
-Defined in: [src/screens/Public/Invitation/AcceptInvitation.interface.ts:8](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/screens/Public/Invitation/AcceptInvitation.interface.ts#L8)
+Defined in: src/screens/Public/Invitation/AcceptInvitation.interface.ts:8

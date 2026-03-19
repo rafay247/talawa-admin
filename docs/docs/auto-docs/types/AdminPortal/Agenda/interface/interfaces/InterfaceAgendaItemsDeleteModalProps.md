@@ -4,7 +4,7 @@
 
 # Interface: InterfaceAgendaItemsDeleteModalProps
 
-Defined in: [src/types/AdminPortal/Agenda/interface.ts:199](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/Agenda/interface.ts#L199)
+Defined in: src/types/AdminPortal/Agenda/interface.ts:199
 
 Props for the AgendaItemsDeleteModal component.
 
@@ -14,7 +14,7 @@ Props for the AgendaItemsDeleteModal component.
 
 > **agendaItemId**: `string`
 
-Defined in: [src/types/AdminPortal/Agenda/interface.ts:202](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/Agenda/interface.ts#L202)
+Defined in: src/types/AdminPortal/Agenda/interface.ts:202
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/types/AdminPortal/Agenda/interface.ts:202](https://github.com/P
 
 > **isOpen**: `boolean`
 
-Defined in: [src/types/AdminPortal/Agenda/interface.ts:200](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/Agenda/interface.ts#L200)
+Defined in: src/types/AdminPortal/Agenda/interface.ts:200
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/types/AdminPortal/Agenda/interface.ts:200](https://github.com/P
 
 > **onClose**: () => `void`
 
-Defined in: [src/types/AdminPortal/Agenda/interface.ts:201](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/Agenda/interface.ts#L201)
+Defined in: src/types/AdminPortal/Agenda/interface.ts:201
 
 #### Returns
 
@@ -42,7 +42,7 @@ Defined in: [src/types/AdminPortal/Agenda/interface.ts:201](https://github.com/P
 
 > **refetchAgendaFolder**: () => `void`
 
-Defined in: [src/types/AdminPortal/Agenda/interface.ts:203](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/Agenda/interface.ts#L203)
+Defined in: src/types/AdminPortal/Agenda/interface.ts:203
 
 #### Returns
 

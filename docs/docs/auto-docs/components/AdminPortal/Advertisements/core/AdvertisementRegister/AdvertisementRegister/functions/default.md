@@ -6,7 +6,7 @@
 
 > **default**(`__namedParameters`): `Element`
 
-Defined in: [src/components/AdminPortal/Advertisements/core/AdvertisementRegister/AdvertisementRegister.tsx:75](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/components/AdminPortal/Advertisements/core/AdvertisementRegister/AdvertisementRegister.tsx#L75)
+Defined in: src/components/AdminPortal/Advertisements/core/AdvertisementRegister/AdvertisementRegister.tsx:75
 
 ## Parameters
 

@@ -6,6 +6,6 @@
 
 > **ModalSize** = `"sm"` \| `"lg"` \| `"xl"`
 
-Defined in: [src/types/shared-components/CRUDModalTemplate/interface.ts:14](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/CRUDModalTemplate/interface.ts#L14)
+Defined in: src/types/shared-components/CRUDModalTemplate/interface.ts:14
 
 Size variants for modals

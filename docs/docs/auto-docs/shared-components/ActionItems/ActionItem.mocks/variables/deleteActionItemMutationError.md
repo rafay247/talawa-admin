@@ -6,7 +6,7 @@
 
 > `const` **deleteActionItemMutationError**: `object`
 
-Defined in: [src/shared-components/ActionItems/ActionItem.mocks.ts:409](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/ActionItems/ActionItem.mocks.ts#L409)
+Defined in: src/shared-components/ActionItems/ActionItem.mocks.ts:409
 
 ## Type Declaration
 

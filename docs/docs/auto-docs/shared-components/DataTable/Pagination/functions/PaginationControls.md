@@ -6,7 +6,7 @@
 
 > **PaginationControls**(`page`): `Element`
 
-Defined in: [src/shared-components/DataTable/Pagination.tsx:25](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/DataTable/Pagination.tsx#L25)
+Defined in: src/shared-components/DataTable/Pagination.tsx:25
 
 PaginationControls component for navigating through paginated data.
 

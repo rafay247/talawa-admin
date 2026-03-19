@@ -6,7 +6,7 @@
 
 > **default**(`id`): `Element`
 
-Defined in: [src/components/UserPortal/EventCard/EventCard.tsx:72](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/components/UserPortal/EventCard/EventCard.tsx#L72)
+Defined in: src/components/UserPortal/EventCard/EventCard.tsx:72
 
 EventCard Component
 

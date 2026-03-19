@@ -6,7 +6,7 @@
 
 > **useDataTableFiltering**\<`T`\>(`options`): `object`
 
-Defined in: [src/shared-components/DataTable/hooks/useDataTableFiltering.ts:42](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/DataTable/hooks/useDataTableFiltering.ts#L42)
+Defined in: src/shared-components/DataTable/hooks/useDataTableFiltering.ts:42
 
 Hook to manage DataTable filtering and search logic.
 

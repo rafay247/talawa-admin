@@ -6,7 +6,7 @@
 
 > **convertTokenColumns**(`columns`): `GridColDef`[]
 
-Defined in: [src/shared-components/DataGridWrapper/DataGridWrapper.tsx:46](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/DataGridWrapper/DataGridWrapper.tsx#L46)
+Defined in: src/shared-components/DataGridWrapper/DataGridWrapper.tsx:46
 
 Converts token-aware column definitions to MUI-compatible GridColDef.
 Transforms spacing token names (e.g., 'space-15') to pixel values (e.g., 150).

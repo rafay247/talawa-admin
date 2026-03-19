@@ -6,7 +6,7 @@
 
 > `const` **memberListQuery**: `object`
 
-Defined in: [src/shared-components/ActionItems/ActionItem.mocks.ts:225](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/ActionItems/ActionItem.mocks.ts#L225)
+Defined in: src/shared-components/ActionItems/ActionItem.mocks.ts:225
 
 ## Type Declaration
 

@@ -4,7 +4,7 @@
 
 # Interface: IEventFormProps
 
-Defined in: [src/types/EventForm/interface.ts:69](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/EventForm/interface.ts#L69)
+Defined in: src/types/EventForm/interface.ts:69
 
 Props interface for the EventForm component.
 Provides a reusable form for creating and editing events across Admin and User portals.
@@ -30,7 +30,7 @@ Provides a reusable form for creating and editing events across Admin and User p
 
 > `optional` **customRecurrenceModalIsOpen**: `boolean`
 
-Defined in: [src/types/EventForm/interface.ts:100](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/EventForm/interface.ts#L100)
+Defined in: src/types/EventForm/interface.ts:100
 
 Optional. When provided (e.g. from EventListCardModals), the recurrence modal is controlled by the parent.
 
@@ -40,7 +40,7 @@ Optional. When provided (e.g. from EventListCardModals), the recurrence modal is
 
 > `optional` **disableRecurrence**: `boolean`
 
-Defined in: [src/types/EventForm/interface.ts:78](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/EventForm/interface.ts#L78)
+Defined in: src/types/EventForm/interface.ts:78
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/types/EventForm/interface.ts:78](https://github.com/PalisadoesF
 
 > `optional` **hideCustomRecurrenceModal**: () => `void`
 
-Defined in: [src/types/EventForm/interface.ts:104](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/EventForm/interface.ts#L104)
+Defined in: src/types/EventForm/interface.ts:104
 
 #### Returns
 
@@ -60,7 +60,7 @@ Defined in: [src/types/EventForm/interface.ts:104](https://github.com/Palisadoes
 
 > `optional` **hideSubmitButton**: `boolean`
 
-Defined in: [src/types/EventForm/interface.ts:91](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/EventForm/interface.ts#L91)
+Defined in: src/types/EventForm/interface.ts:91
 
 If true, the built-in submit button is hidden.
 Use when the parent component manages its own footer action buttons.
@@ -71,7 +71,7 @@ Use when the parent component manages its own footer action buttons.
 
 > **initialValues**: [`IEventFormValues`](IEventFormValues.md)
 
-Defined in: [src/types/EventForm/interface.ts:70](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/EventForm/interface.ts#L70)
+Defined in: src/types/EventForm/interface.ts:70
 
 ***
 
@@ -79,7 +79,7 @@ Defined in: [src/types/EventForm/interface.ts:70](https://github.com/PalisadoesF
 
 > **onCancel**: () => `void`
 
-Defined in: [src/types/EventForm/interface.ts:72](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/EventForm/interface.ts#L72)
+Defined in: src/types/EventForm/interface.ts:72
 
 #### Returns
 
@@ -91,7 +91,7 @@ Defined in: [src/types/EventForm/interface.ts:72](https://github.com/PalisadoesF
 
 > `optional` **onStateChange**: (`state`) => `void`
 
-Defined in: [src/types/EventForm/interface.ts:96](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/EventForm/interface.ts#L96)
+Defined in: src/types/EventForm/interface.ts:96
 
 Optional callback fired whenever the internal form state changes.
 Useful for syncing state to a parent component that manages complex layout or options before submit.
@@ -112,7 +112,7 @@ Useful for syncing state to a parent component that manages complex layout or op
 
 > **onSubmit**: (`payload`) => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/types/EventForm/interface.ts:71](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/EventForm/interface.ts#L71)
+Defined in: src/types/EventForm/interface.ts:71
 
 #### Parameters
 
@@ -130,7 +130,7 @@ Defined in: [src/types/EventForm/interface.ts:71](https://github.com/PalisadoesF
 
 > `optional` **readOnly**: `boolean`
 
-Defined in: [src/types/EventForm/interface.ts:86](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/EventForm/interface.ts#L86)
+Defined in: src/types/EventForm/interface.ts:86
 
 If true, all form fields are disabled (view-only mode).
 Used when the PreviewModal is opened by a user who can't edit the event.
@@ -141,7 +141,7 @@ Used when the PreviewModal is opened by a user who can't edit the event.
 
 > `optional` **setCustomRecurrenceModalIsOpen**: (`state`) => `void`
 
-Defined in: [src/types/EventForm/interface.ts:101](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/EventForm/interface.ts#L101)
+Defined in: src/types/EventForm/interface.ts:101
 
 #### Parameters
 
@@ -159,7 +159,7 @@ Defined in: [src/types/EventForm/interface.ts:101](https://github.com/Palisadoes
 
 > `optional` **showCancelButton**: `boolean`
 
-Defined in: [src/types/EventForm/interface.ts:81](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/EventForm/interface.ts#L81)
+Defined in: src/types/EventForm/interface.ts:81
 
 ***
 
@@ -167,7 +167,7 @@ Defined in: [src/types/EventForm/interface.ts:81](https://github.com/PalisadoesF
 
 > `optional` **showCreateChat**: `boolean`
 
-Defined in: [src/types/EventForm/interface.ts:74](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/EventForm/interface.ts#L74)
+Defined in: src/types/EventForm/interface.ts:74
 
 ***
 
@@ -175,7 +175,7 @@ Defined in: [src/types/EventForm/interface.ts:74](https://github.com/PalisadoesF
 
 > `optional` **showPublicToggle**: `boolean`
 
-Defined in: [src/types/EventForm/interface.ts:76](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/EventForm/interface.ts#L76)
+Defined in: src/types/EventForm/interface.ts:76
 
 ***
 
@@ -183,7 +183,7 @@ Defined in: [src/types/EventForm/interface.ts:76](https://github.com/PalisadoesF
 
 > `optional` **showRecurrenceToggle**: `boolean`
 
-Defined in: [src/types/EventForm/interface.ts:80](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/EventForm/interface.ts#L80)
+Defined in: src/types/EventForm/interface.ts:80
 
 ***
 
@@ -191,7 +191,7 @@ Defined in: [src/types/EventForm/interface.ts:80](https://github.com/PalisadoesF
 
 > `optional` **showRegisterable**: `boolean`
 
-Defined in: [src/types/EventForm/interface.ts:75](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/EventForm/interface.ts#L75)
+Defined in: src/types/EventForm/interface.ts:75
 
 ***
 
@@ -199,7 +199,7 @@ Defined in: [src/types/EventForm/interface.ts:75](https://github.com/PalisadoesF
 
 > **submitLabel**: `string`
 
-Defined in: [src/types/EventForm/interface.ts:73](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/EventForm/interface.ts#L73)
+Defined in: src/types/EventForm/interface.ts:73
 
 ***
 
@@ -207,4 +207,4 @@ Defined in: [src/types/EventForm/interface.ts:73](https://github.com/PalisadoesF
 
 > `optional` **submitting**: `boolean`
 
-Defined in: [src/types/EventForm/interface.ts:79](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/EventForm/interface.ts#L79)
+Defined in: src/types/EventForm/interface.ts:79

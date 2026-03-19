@@ -4,7 +4,7 @@
 
 # Enumeration: UserRole
 
-Defined in: [src/utils/interfaces.ts:316](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/utils/interfaces.ts#L316)
+Defined in: src/utils/interfaces.ts:316
 
 Represents the role of a user within the system.
 
@@ -14,7 +14,7 @@ Represents the role of a user within the system.
 
 > **Administrator**: `"administrator"`
 
-Defined in: [src/utils/interfaces.ts:317](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/utils/interfaces.ts#L317)
+Defined in: src/utils/interfaces.ts:317
 
 ***
 
@@ -22,4 +22,4 @@ Defined in: [src/utils/interfaces.ts:317](https://github.com/PalisadoesFoundatio
 
 > **Regular**: `"regular"`
 
-Defined in: [src/utils/interfaces.ts:318](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/utils/interfaces.ts#L318)
+Defined in: src/utils/interfaces.ts:318

@@ -6,7 +6,7 @@
 
 > `const` **MOCKS\_EMPTY**: `object`[]
 
-Defined in: [src/screens/AdminPortal/EventVolunteers/VolunteerGroups/modal/VolunteerGroups.mocks.ts:318](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/screens/AdminPortal/EventVolunteers/VolunteerGroups/modal/VolunteerGroups.mocks.ts#L318)
+Defined in: src/screens/AdminPortal/EventVolunteers/VolunteerGroups/modal/VolunteerGroups.mocks.ts:318
 
 ## Type Declaration
 

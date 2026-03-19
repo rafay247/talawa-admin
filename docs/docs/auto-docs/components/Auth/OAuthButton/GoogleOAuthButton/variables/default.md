@@ -6,7 +6,7 @@
 
 > `const` **default**: `React.FC`\<[`Props`](../../types/type-aliases/Props.md)\>
 
-Defined in: [src/components/Auth/OAuthButton/GoogleOAuthButton.tsx:31](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/components/Auth/OAuthButton/GoogleOAuthButton.tsx#L31)
+Defined in: src/components/Auth/OAuthButton/GoogleOAuthButton.tsx:31
 
 Google OAuth authentication button component.
 

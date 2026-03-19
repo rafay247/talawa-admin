@@ -6,7 +6,7 @@
 
 > **debounceInput**\<`T`\>(`fn`, `wait`): `DebouncedFunc`\<`T`\>
 
-Defined in: [src/utils/performance.ts:13](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/utils/performance.ts#L13)
+Defined in: src/utils/performance.ts:13
 
 Debounces an input handler with `leading: false, trailing: true`.
 

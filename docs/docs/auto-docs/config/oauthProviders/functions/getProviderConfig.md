@@ -6,7 +6,7 @@
 
 > **getProviderConfig**(`provider`): [`IOAuthProviderConfig`](../../../types/Auth/auth/interfaces/IOAuthProviderConfig.md)
 
-Defined in: [src/config/oauthProviders.ts:42](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/config/oauthProviders.ts#L42)
+Defined in: src/config/oauthProviders.ts:42
 
 Get config for single provider
 

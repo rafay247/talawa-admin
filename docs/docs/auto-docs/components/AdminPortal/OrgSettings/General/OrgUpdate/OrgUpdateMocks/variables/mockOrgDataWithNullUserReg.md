@@ -6,7 +6,7 @@
 
 > `const` **mockOrgDataWithNullUserReg**: `object`
 
-Defined in: [src/components/AdminPortal/OrgSettings/General/OrgUpdate/OrgUpdateMocks.ts:36](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/components/AdminPortal/OrgSettings/General/OrgUpdate/OrgUpdateMocks.ts#L36)
+Defined in: src/components/AdminPortal/OrgSettings/General/OrgUpdate/OrgUpdateMocks.ts:36
 
 Variant with null isUserRegistrationRequired for switch default tests.
 

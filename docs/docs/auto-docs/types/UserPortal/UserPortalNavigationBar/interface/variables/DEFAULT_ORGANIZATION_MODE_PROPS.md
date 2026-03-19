@@ -6,6 +6,6 @@
 
 > `const` **DEFAULT\_ORGANIZATION\_MODE\_PROPS**: `Partial`\<[`InterfaceUserPortalNavbarProps`](../interfaces/InterfaceUserPortalNavbarProps.md)\>
 
-Defined in: [src/types/UserPortal/UserPortalNavigationBar/interface.ts:267](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/UserPortalNavigationBar/interface.ts#L267)
+Defined in: src/types/UserPortal/UserPortalNavigationBar/interface.ts:267
 
 Default props for organization mode

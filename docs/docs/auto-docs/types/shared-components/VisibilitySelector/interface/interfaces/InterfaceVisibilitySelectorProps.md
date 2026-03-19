@@ -4,7 +4,7 @@
 
 # Interface: InterfaceVisibilitySelectorProps
 
-Defined in: [src/types/shared-components/VisibilitySelector/interface.ts:6](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/VisibilitySelector/interface.ts#L6)
+Defined in: src/types/shared-components/VisibilitySelector/interface.ts:6
 
 Props for the VisibilitySelector component.
 
@@ -14,7 +14,7 @@ Props for the VisibilitySelector component.
 
 > `optional` **disabled**: `boolean`
 
-Defined in: [src/types/shared-components/VisibilitySelector/interface.ts:10](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/VisibilitySelector/interface.ts#L10)
+Defined in: src/types/shared-components/VisibilitySelector/interface.ts:10
 
 If true, all radio buttons are disabled (view-only mode)
 
@@ -24,7 +24,7 @@ If true, all radio buttons are disabled (view-only mode)
 
 > **setVisibility**: (`visibility`) => `void`
 
-Defined in: [src/types/shared-components/VisibilitySelector/interface.ts:8](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/VisibilitySelector/interface.ts#L8)
+Defined in: src/types/shared-components/VisibilitySelector/interface.ts:8
 
 #### Parameters
 
@@ -42,4 +42,4 @@ Defined in: [src/types/shared-components/VisibilitySelector/interface.ts:8](http
 
 > **visibility**: [`EventVisibility`](../../../../../shared-components/EventForm/utils/visibilityUtils/type-aliases/EventVisibility.md)
 
-Defined in: [src/types/shared-components/VisibilitySelector/interface.ts:7](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/VisibilitySelector/interface.ts#L7)
+Defined in: src/types/shared-components/VisibilitySelector/interface.ts:7

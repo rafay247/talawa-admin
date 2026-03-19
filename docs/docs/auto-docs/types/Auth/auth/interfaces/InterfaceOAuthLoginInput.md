@@ -4,7 +4,7 @@
 
 # Interface: InterfaceOAuthLoginInput
 
-Defined in: [src/types/Auth/auth.ts:24](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Auth/auth.ts#L24)
+Defined in: src/types/Auth/auth.ts:24
 
 Input data required for OAuth login flow.
 
@@ -14,7 +14,7 @@ Input data required for OAuth login flow.
 
 > **authorizationCode**: `string`
 
-Defined in: [src/types/Auth/auth.ts:28](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Auth/auth.ts#L28)
+Defined in: src/types/Auth/auth.ts:28
 
 Authorization code received from OAuth provider
 
@@ -24,7 +24,7 @@ Authorization code received from OAuth provider
 
 > **provider**: [`OAuthProviderKey`](../type-aliases/OAuthProviderKey.md)
 
-Defined in: [src/types/Auth/auth.ts:26](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Auth/auth.ts#L26)
+Defined in: src/types/Auth/auth.ts:26
 
 The OAuth provider to use for authentication
 
@@ -34,6 +34,6 @@ The OAuth provider to use for authentication
 
 > **redirectUri**: `string`
 
-Defined in: [src/types/Auth/auth.ts:30](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Auth/auth.ts#L30)
+Defined in: src/types/Auth/auth.ts:30
 
 Redirect URI registered with the OAuth provider

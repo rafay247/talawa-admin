@@ -6,7 +6,7 @@
 
 > `const` **markActionItemAsPendingMutationError**: `object`
 
-Defined in: [src/shared-components/ActionItems/ActionItem.mocks.ts:378](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/ActionItems/ActionItem.mocks.ts#L378)
+Defined in: src/shared-components/ActionItems/ActionItem.mocks.ts:378
 
 ## Type Declaration
 

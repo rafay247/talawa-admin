@@ -6,7 +6,7 @@
 
 > `const` **MOCKS\_UNDEFINED\_INVITE\_ONLY**: `object`[]
 
-Defined in: [src/components/AdminPortal/EventManagement/Dashboard/EventDashboard.mocks.ts:206](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/components/AdminPortal/EventManagement/Dashboard/EventDashboard.mocks.ts#L206)
+Defined in: src/components/AdminPortal/EventManagement/Dashboard/EventDashboard.mocks.ts:206
 
 ## Type Declaration
 

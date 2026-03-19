@@ -6,7 +6,7 @@
 
 > **mapCreateEventInputToMutationInput**(`input`): [`IMutationCreateEventInput`](../../interface/interfaces/IMutationCreateEventInput.md)
 
-Defined in: [src/types/Event/createEventInput.ts:20](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Event/createEventInput.ts#L20)
+Defined in: src/types/Event/createEventInput.ts:20
 
 Maps flexible UI/form create-event input to GraphQL mutation input.
 

@@ -4,7 +4,7 @@
 
 # Interface: InterfaceSignInResult
 
-Defined in: [src/types/Auth/LoginForm/interface.ts:15](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Auth/LoginForm/interface.ts#L15)
+Defined in: src/types/Auth/LoginForm/interface.ts:15
 
 Shape of the signIn result from SIGNIN_QUERY, passed to onSuccess so the
 parent can handle session, redirect, and invitation logic.
@@ -15,7 +15,7 @@ parent can handle session, redirect, and invitation logic.
 
 > **authenticationToken**: `string`
 
-Defined in: [src/types/Auth/LoginForm/interface.ts:25](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Auth/LoginForm/interface.ts#L25)
+Defined in: src/types/Auth/LoginForm/interface.ts:25
 
 ***
 
@@ -23,7 +23,7 @@ Defined in: [src/types/Auth/LoginForm/interface.ts:25](https://github.com/Palisa
 
 > `optional` **refreshToken**: `string`
 
-Defined in: [src/types/Auth/LoginForm/interface.ts:26](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Auth/LoginForm/interface.ts#L26)
+Defined in: src/types/Auth/LoginForm/interface.ts:26
 
 ***
 
@@ -31,7 +31,7 @@ Defined in: [src/types/Auth/LoginForm/interface.ts:26](https://github.com/Palisa
 
 > **user**: `object`
 
-Defined in: [src/types/Auth/LoginForm/interface.ts:16](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Auth/LoginForm/interface.ts#L16)
+Defined in: src/types/Auth/LoginForm/interface.ts:16
 
 #### avatarURL
 

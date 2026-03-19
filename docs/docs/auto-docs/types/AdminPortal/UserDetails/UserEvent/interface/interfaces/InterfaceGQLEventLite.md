@@ -4,7 +4,7 @@
 
 # Interface: InterfaceGQLEventLite
 
-Defined in: [src/types/AdminPortal/UserDetails/UserEvent/interface.ts:27](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/UserDetails/UserEvent/interface.ts#L27)
+Defined in: src/types/AdminPortal/UserDetails/UserEvent/interface.ts:27
 
 Represents a minimal GraphQL event reference used
 for relational fields such as attended events.
@@ -15,4 +15,4 @@ for relational fields such as attended events.
 
 > **id**: `string`
 
-Defined in: [src/types/AdminPortal/UserDetails/UserEvent/interface.ts:28](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/AdminPortal/UserDetails/UserEvent/interface.ts#L28)
+Defined in: src/types/AdminPortal/UserDetails/UserEvent/interface.ts:28

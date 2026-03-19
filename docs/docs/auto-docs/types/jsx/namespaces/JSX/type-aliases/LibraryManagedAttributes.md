@@ -6,7 +6,7 @@
 
 > **LibraryManagedAttributes**\<`TComponent`, `TProps`\> = `ReactSource.LibraryManagedAttributes`\<`TComponent`, `TProps`\>
 
-Defined in: [src/types/jsx.d.ts:18](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/jsx.d.ts#L18)
+Defined in: src/types/jsx.d.ts:18
 
 ## Type Parameters
 

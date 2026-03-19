@@ -6,7 +6,7 @@
 
 > **PromiseFunction**\<`T`\> = () => `Promise`\<`T`\>
 
-Defined in: [src/types/shared-components/NotificationToast/interface.ts:59](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/NotificationToast/interface.ts#L59)
+Defined in: src/types/shared-components/NotificationToast/interface.ts:59
 
 Promisified function type.
 

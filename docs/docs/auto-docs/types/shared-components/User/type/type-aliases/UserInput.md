@@ -6,7 +6,7 @@
 
 > **UserInput** = `object`
 
-Defined in: [src/types/shared-components/User/type.ts:34](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/User/type.ts#L34)
+Defined in: src/types/shared-components/User/type.ts:34
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/types/shared-components/User/type.ts:34](https://github.com/Pal
 
 > **appLanguageCode**: `string`
 
-Defined in: [src/types/shared-components/User/type.ts:35](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/User/type.ts#L35)
+Defined in: src/types/shared-components/User/type.ts:35
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/types/shared-components/User/type.ts:35](https://github.com/Pal
 
 > **email**: `string`
 
-Defined in: [src/types/shared-components/User/type.ts:36](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/User/type.ts#L36)
+Defined in: src/types/shared-components/User/type.ts:36
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/types/shared-components/User/type.ts:36](https://github.com/Pal
 
 > **firstName**: `string`
 
-Defined in: [src/types/shared-components/User/type.ts:37](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/User/type.ts#L37)
+Defined in: src/types/shared-components/User/type.ts:37
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [src/types/shared-components/User/type.ts:37](https://github.com/Pal
 
 > **lastName**: `string`
 
-Defined in: [src/types/shared-components/User/type.ts:38](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/User/type.ts#L38)
+Defined in: src/types/shared-components/User/type.ts:38
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [src/types/shared-components/User/type.ts:38](https://github.com/Pal
 
 > **password**: `string`
 
-Defined in: [src/types/shared-components/User/type.ts:39](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/User/type.ts#L39)
+Defined in: src/types/shared-components/User/type.ts:39
 
 ***
 
@@ -54,4 +54,4 @@ Defined in: [src/types/shared-components/User/type.ts:39](https://github.com/Pal
 
 > **selectedOrganization**: `string`
 
-Defined in: [src/types/shared-components/User/type.ts:40](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/User/type.ts#L40)
+Defined in: src/types/shared-components/User/type.ts:40

@@ -6,7 +6,7 @@
 
 > `const` **organizationDataMock**: `object`
 
-Defined in: [src/components/UserPortal/UserPortalNavigationBar/UserPortalNavigationBarMocks.ts:49](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/components/UserPortal/UserPortalNavigationBar/UserPortalNavigationBarMocks.ts#L49)
+Defined in: src/components/UserPortal/UserPortalNavigationBar/UserPortalNavigationBarMocks.ts:49
 
 Mock GraphQL response for fetching organization basic data
 

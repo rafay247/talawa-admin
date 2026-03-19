@@ -6,7 +6,7 @@
 
 > `const` **updateActionItemMutation**: `object`
 
-Defined in: [src/shared-components/ActionItems/ActionItem.mocks.ts:334](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/ActionItems/ActionItem.mocks.ts#L334)
+Defined in: src/shared-components/ActionItems/ActionItem.mocks.ts:334
 
 ## Type Declaration
 

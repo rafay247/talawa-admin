@@ -6,7 +6,7 @@
 
 > **default**(`__namedParameters`): `Element`
 
-Defined in: [src/shared-components/Avatar/Avatar.tsx:31](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/Avatar/Avatar.tsx#L31)
+Defined in: src/shared-components/Avatar/Avatar.tsx:31
 
 ## Parameters
 

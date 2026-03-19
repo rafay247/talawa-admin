@@ -4,7 +4,7 @@
 
 # Interface: ILoginCredentials
 
-Defined in: [src/types/Auth/useLogin/interface.ts:6](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Auth/useLogin/interface.ts#L6)
+Defined in: src/types/Auth/useLogin/interface.ts:6
 
 Credentials required for login.
 
@@ -14,7 +14,7 @@ Credentials required for login.
 
 > **email**: `string`
 
-Defined in: [src/types/Auth/useLogin/interface.ts:7](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Auth/useLogin/interface.ts#L7)
+Defined in: src/types/Auth/useLogin/interface.ts:7
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/types/Auth/useLogin/interface.ts:7](https://github.com/Palisado
 
 > **password**: `string`
 
-Defined in: [src/types/Auth/useLogin/interface.ts:8](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Auth/useLogin/interface.ts#L8)
+Defined in: src/types/Auth/useLogin/interface.ts:8
 
 ***
 
@@ -30,4 +30,4 @@ Defined in: [src/types/Auth/useLogin/interface.ts:8](https://github.com/Palisado
 
 > `optional` **recaptchaToken**: `string`
 
-Defined in: [src/types/Auth/useLogin/interface.ts:9](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/Auth/useLogin/interface.ts#L9)
+Defined in: src/types/Auth/useLogin/interface.ts:9

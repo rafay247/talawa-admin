@@ -6,7 +6,7 @@
 
 > `const` **eventData**: `object`[]
 
-Defined in: [src/components/EventCalender/EventCalenderMocks.ts:10](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/components/EventCalender/EventCalenderMocks.ts#L10)
+Defined in: src/components/EventCalender/EventCalenderMocks.ts:10
 
 ## Type Declaration
 

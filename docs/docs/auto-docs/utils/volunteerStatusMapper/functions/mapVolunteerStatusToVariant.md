@@ -6,7 +6,7 @@
 
 > **mapVolunteerStatusToVariant**(`status`): `object`
 
-Defined in: [src/utils/volunteerStatusMapper.ts:26](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/utils/volunteerStatusMapper.ts#L26)
+Defined in: src/utils/volunteerStatusMapper.ts:26
 
 Maps volunteer membership status to StatusBadge variant.
 

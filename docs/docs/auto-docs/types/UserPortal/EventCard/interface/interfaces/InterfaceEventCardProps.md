@@ -4,7 +4,7 @@
 
 # Interface: InterfaceEventCardProps
 
-Defined in: [src/types/UserPortal/EventCard/interface.ts:6](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/EventCard/interface.ts#L6)
+Defined in: src/types/UserPortal/EventCard/interface.ts:6
 
 Interface for EventCard component props.
 
@@ -14,7 +14,7 @@ Interface for EventCard component props.
 
 > `optional` **allDay**: `boolean`
 
-Defined in: [src/types/UserPortal/EventCard/interface.ts:24](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/EventCard/interface.ts#L24)
+Defined in: src/types/UserPortal/EventCard/interface.ts:24
 
 Whether the event is all day
 
@@ -24,7 +24,7 @@ Whether the event is all day
 
 > **attendees**: `Partial`\<[`User`](../../../../Event/type/type-aliases/User.md)\>[]
 
-Defined in: [src/types/UserPortal/EventCard/interface.ts:32](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/EventCard/interface.ts#L32)
+Defined in: src/types/UserPortal/EventCard/interface.ts:32
 
 List of users attending the event
 
@@ -34,7 +34,7 @@ List of users attending the event
 
 > **creator**: `Partial`\<[`User`](../../../../Event/type/type-aliases/User.md)\>
 
-Defined in: [src/types/UserPortal/EventCard/interface.ts:30](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/EventCard/interface.ts#L30)
+Defined in: src/types/UserPortal/EventCard/interface.ts:30
 
 Information about the user who created the event
 
@@ -44,7 +44,7 @@ Information about the user who created the event
 
 > **description**: `string`
 
-Defined in: [src/types/UserPortal/EventCard/interface.ts:12](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/EventCard/interface.ts#L12)
+Defined in: src/types/UserPortal/EventCard/interface.ts:12
 
 Detailed description of the event
 
@@ -54,7 +54,7 @@ Detailed description of the event
 
 > **endAt**: `string`
 
-Defined in: [src/types/UserPortal/EventCard/interface.ts:18](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/EventCard/interface.ts#L18)
+Defined in: src/types/UserPortal/EventCard/interface.ts:18
 
 ISO string for the event end date/time (nullable for all-day events)
 
@@ -64,7 +64,7 @@ ISO string for the event end date/time (nullable for all-day events)
 
 > `optional` **endDate**: `string`
 
-Defined in: [src/types/UserPortal/EventCard/interface.ts:22](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/EventCard/interface.ts#L22)
+Defined in: src/types/UserPortal/EventCard/interface.ts:22
 
 Date string (YYYY-MM-DD) for all-day event end
 
@@ -74,7 +74,7 @@ Date string (YYYY-MM-DD) for all-day event end
 
 > `optional` **endTime**: `string`
 
-Defined in: [src/types/UserPortal/EventCard/interface.ts:28](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/EventCard/interface.ts#L28)
+Defined in: src/types/UserPortal/EventCard/interface.ts:28
 
 formatted end time string (optional)
 
@@ -84,7 +84,7 @@ formatted end time string (optional)
 
 > **id**: `string`
 
-Defined in: [src/types/UserPortal/EventCard/interface.ts:8](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/EventCard/interface.ts#L8)
+Defined in: src/types/UserPortal/EventCard/interface.ts:8
 
 Unique identifier for the event
 
@@ -94,7 +94,7 @@ Unique identifier for the event
 
 > **isInviteOnly**: `boolean`
 
-Defined in: [src/types/UserPortal/EventCard/interface.ts:37](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/EventCard/interface.ts#L37)
+Defined in: src/types/UserPortal/EventCard/interface.ts:37
 
 Determines if the event is restricted to invited participants only.
 When true, only invited users can see and access the event.
@@ -105,7 +105,7 @@ When true, only invited users can see and access the event.
 
 > **location**: `string`
 
-Defined in: [src/types/UserPortal/EventCard/interface.ts:14](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/EventCard/interface.ts#L14)
+Defined in: src/types/UserPortal/EventCard/interface.ts:14
 
 Physical or virtual location of the event
 
@@ -115,7 +115,7 @@ Physical or virtual location of the event
 
 > **name**: `string`
 
-Defined in: [src/types/UserPortal/EventCard/interface.ts:10](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/EventCard/interface.ts#L10)
+Defined in: src/types/UserPortal/EventCard/interface.ts:10
 
 Name or title of the event
 
@@ -125,7 +125,7 @@ Name or title of the event
 
 > **startAt**: `string`
 
-Defined in: [src/types/UserPortal/EventCard/interface.ts:16](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/EventCard/interface.ts#L16)
+Defined in: src/types/UserPortal/EventCard/interface.ts:16
 
 ISO string for the event start date/time (nullable for all-day events)
 
@@ -135,7 +135,7 @@ ISO string for the event start date/time (nullable for all-day events)
 
 > `optional` **startDate**: `string`
 
-Defined in: [src/types/UserPortal/EventCard/interface.ts:20](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/EventCard/interface.ts#L20)
+Defined in: src/types/UserPortal/EventCard/interface.ts:20
 
 Date string (YYYY-MM-DD) for all-day event start
 
@@ -145,6 +145,6 @@ Date string (YYYY-MM-DD) for all-day event start
 
 > `optional` **startTime**: `string`
 
-Defined in: [src/types/UserPortal/EventCard/interface.ts:26](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/UserPortal/EventCard/interface.ts#L26)
+Defined in: src/types/UserPortal/EventCard/interface.ts:26
 
 formatted start time string (optional)

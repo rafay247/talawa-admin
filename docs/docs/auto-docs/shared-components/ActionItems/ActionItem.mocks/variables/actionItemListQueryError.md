@@ -6,7 +6,7 @@
 
 > `const` **actionItemListQueryError**: `object`
 
-Defined in: [src/shared-components/ActionItems/ActionItem.mocks.ts:322](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/ActionItems/ActionItem.mocks.ts#L322)
+Defined in: src/shared-components/ActionItems/ActionItem.mocks.ts:322
 
 ## Type Declaration
 

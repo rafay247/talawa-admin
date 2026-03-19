@@ -6,7 +6,7 @@
 
 > **areOptionsEqual**(`option`, `value`): `boolean`
 
-Defined in: [src/utils/autocompleteHelpers.ts:10](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/utils/autocompleteHelpers.ts#L10)
+Defined in: src/utils/autocompleteHelpers.ts:10
 
 Compares two user options by their IDs to determine equality in Autocomplete.
 

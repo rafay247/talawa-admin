@@ -4,7 +4,7 @@
 
 # Interface: InterfacePasswordUpdateModalProps
 
-Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:4](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/PasswordUpdateModal/interface.ts#L4)
+Defined in: src/types/shared-components/PasswordUpdateModal/interface.ts:4
 
 Props for the shared PasswordUpdateModal component.
 
@@ -14,7 +14,7 @@ Props for the shared PasswordUpdateModal component.
 
 > **confirmPasswordLabel**: `string`
 
-Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:22](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/PasswordUpdateModal/interface.ts#L22)
+Defined in: src/types/shared-components/PasswordUpdateModal/interface.ts:22
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:22](ht
 
 > `optional` **hidePreviousPassword**: `boolean`
 
-Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:17](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/PasswordUpdateModal/interface.ts#L17)
+Defined in: src/types/shared-components/PasswordUpdateModal/interface.ts:17
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:17](ht
 
 > `optional` **loading**: `boolean`
 
-Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:14](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/PasswordUpdateModal/interface.ts#L14)
+Defined in: src/types/shared-components/PasswordUpdateModal/interface.ts:14
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:14](ht
 
 > **newPasswordLabel**: `string`
 
-Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:21](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/PasswordUpdateModal/interface.ts#L21)
+Defined in: src/types/shared-components/PasswordUpdateModal/interface.ts:21
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:21](ht
 
 > **oldPasswordLabel**: `string`
 
-Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:20](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/PasswordUpdateModal/interface.ts#L20)
+Defined in: src/types/shared-components/PasswordUpdateModal/interface.ts:20
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:20](ht
 
 > **onChange**: (`e`) => `void`
 
-Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:15](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/PasswordUpdateModal/interface.ts#L15)
+Defined in: src/types/shared-components/PasswordUpdateModal/interface.ts:15
 
 #### Parameters
 
@@ -72,7 +72,7 @@ Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:15](ht
 
 > **onClose**: () => `void`
 
-Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:6](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/PasswordUpdateModal/interface.ts#L6)
+Defined in: src/types/shared-components/PasswordUpdateModal/interface.ts:6
 
 #### Returns
 
@@ -84,7 +84,7 @@ Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:6](htt
 
 > **onSubmit**: () => `void` \| `Promise`\<`void`\>
 
-Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:7](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/PasswordUpdateModal/interface.ts#L7)
+Defined in: src/types/shared-components/PasswordUpdateModal/interface.ts:7
 
 #### Returns
 
@@ -96,7 +96,7 @@ Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:7](htt
 
 > **open**: `boolean`
 
-Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:5](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/PasswordUpdateModal/interface.ts#L5)
+Defined in: src/types/shared-components/PasswordUpdateModal/interface.ts:5
 
 ***
 
@@ -104,7 +104,7 @@ Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:5](htt
 
 > **saveText**: `string`
 
-Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:19](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/PasswordUpdateModal/interface.ts#L19)
+Defined in: src/types/shared-components/PasswordUpdateModal/interface.ts:19
 
 ***
 
@@ -112,7 +112,7 @@ Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:19](ht
 
 > **title**: `string`
 
-Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:18](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/PasswordUpdateModal/interface.ts#L18)
+Defined in: src/types/shared-components/PasswordUpdateModal/interface.ts:18
 
 ***
 
@@ -120,7 +120,7 @@ Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:18](ht
 
 > **values**: `object`
 
-Defined in: [src/types/shared-components/PasswordUpdateModal/interface.ts:9](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/PasswordUpdateModal/interface.ts#L9)
+Defined in: src/types/shared-components/PasswordUpdateModal/interface.ts:9
 
 #### confirmNewPassword
 

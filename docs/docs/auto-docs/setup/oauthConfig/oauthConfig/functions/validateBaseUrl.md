@@ -6,7 +6,7 @@
 
 > **validateBaseUrl**(`value`): `string` \| `boolean`
 
-Defined in: [src/setup/oauthConfig/oauthConfig.ts:39](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/setup/oauthConfig/oauthConfig.ts#L39)
+Defined in: src/setup/oauthConfig/oauthConfig.ts:39
 
 Validates that a base URL is not empty and is a valid http/https URL.
 

@@ -4,7 +4,7 @@
 
 # Interface: IActionItemList
 
-Defined in: [src/types/shared-components/ActionItems/interface.ts:83](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/ActionItems/interface.ts#L83)
+Defined in: src/types/shared-components/ActionItems/interface.ts:83
 
 ## Properties
 
@@ -12,4 +12,4 @@ Defined in: [src/types/shared-components/ActionItems/interface.ts:83](https://gi
 
 > **actionItemsByOrganization**: [`IActionItemInfo`](IActionItemInfo.md)[]
 
-Defined in: [src/types/shared-components/ActionItems/interface.ts:84](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/types/shared-components/ActionItems/interface.ts#L84)
+Defined in: src/types/shared-components/ActionItems/interface.ts:84

@@ -6,7 +6,7 @@
 
 > `const` **RecurrenceEndOptionsSection**: `React.FC`\<[`InterfaceRecurrenceEndOptionsSectionProps`](../../../../types/shared-components/Recurrence/interface/interfaces/InterfaceRecurrenceEndOptionsSectionProps.md)\>
 
-Defined in: [src/shared-components/Recurrence/RecurrenceEndOptionsSection.tsx:34](https://github.com/PalisadoesFoundation/talawa-admin/blob/main/src/shared-components/Recurrence/RecurrenceEndOptionsSection.tsx#L34)
+Defined in: src/shared-components/Recurrence/RecurrenceEndOptionsSection.tsx:34
 
 Recurrence end options section.
 
